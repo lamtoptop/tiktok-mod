@@ -1,0 +1,9 @@
+Package: com.zaka.tiktokmod
+Name: Zaka TikTok Mod
+Version: 2.0.0
+Architecture: iphoneos-arm64
+Description: Mod TikTok iOS có menu chỉnh trong app (nút nổi ZK): bỏ watermark, tải video không cần login, chặn quảng cáo, giả mã vùng
+Maintainer: Zaka
+Author: Zaka
+Section: Tweaks
+Depends: mobilesubstrate
